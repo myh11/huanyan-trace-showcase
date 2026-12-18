@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="换颜溯真：基于多模型人脸交换与可信溯源的深伪安全平台课程项目展示">
+<title>换颜溯真 · 深伪安全平台</title>
+<style>
+:root{color-scheme:dark;--bg:#07111e;--panel:#0e2032;--line:#1f3b50;--text:#e9f3fb;--muted:#9db2c5;--cyan:#43e2d1;--blue:#78a9ff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#12334a 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}a{color:var(--cyan)}.wrap{max-width:1160px;margin:auto;padding:26px}.nav{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px}.brand{font-weight:800;letter-spacing:.12em;color:var(--cyan)}.hero{padding:88px 0 55px;max-width:850px}.tag{color:var(--cyan);font-size:13px;letter-spacing:.16em;font-weight:700}.hero h1{font-size:clamp(38px,7vw,76px);line-height:1.12;margin:18px 0}.hero p{font-size:19px;color:var(--muted);max-width:750px}.pill{display:inline-flex;border:1px solid #31566a;padding:7px 13px;border-radius:99px;color:#c4d8e8;font-size:13px;margin:8px 8px 0 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:32px 0}.card{border:1px solid var(--line);background:linear-gradient(150deg,#10263a,#0a1928);border-radius:16px;padding:24px}.card h3{margin:4px 0 9px}.card p,.sub{color:var(--muted)}.num{font-size:12px;color:var(--cyan);letter-spacing:.15em}.section{padding:34px 0}.section h2{font-size:28px;margin:0 0 16px}.flow{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}.step{border:1px solid var(--line);background:#0d1d2c;border-radius:12px;padding:14px 17px;flex:1 1 145px}.step b{display:block;color:var(--cyan);font-size:13px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{border:1px solid var(--line);padding:18px;border-radius:12px;background:#0d1d2c}.metric strong{display:block;font-size:26px;color:var(--cyan)}.notice{border-left:3px solid #e4b756;padding:14px 18px;background:#1b211e;color:#d7d5c9;border-radius:0 10px 10px 0}.footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 42px;color:var(--muted);font-size:13px}@media(max-width:760px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.hero{padding-top:60px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="nav"><div class="brand">HUANYAN TRACE</div><div>人工智能安全课程项目 · 在线展示版</div></header>
+<section class="hero"><div class="tag">DEEPFAKE SECURITY · TRACEABILITY</div><h1>换颜溯真</h1><p>基于多模型人脸交换与可信溯源的深伪安全平台。以可解释的图像处理流程为主线，串联生成、检测、评估与来源核验，探索深度伪造技术的安全边界。</p><span class="pill">多模型对照</span><span class="pill">过程可视化</span><span class="pill">可信溯源</span><span class="pill">本地隐私管理</span></section>
+<section class="section"><h2>平台能力</h2><div class="grid">
+<article class="card"><div class="num">01 / GENERATION</div><h3>人脸交换与质量评估</h3><p>M1传统几何基线、HyperSwap与SimSwap预训练推理，并提供FSRCNN增强与融合策略对照。保存算法过程图，支持同输入配对实验。</p></article>
+<article class="card"><div class="num">02 / VIDEO</div><h3>短视频逐帧处理</h3><p>提取一次源身份特征，再对目标视频逐帧检测、交换与融合；记录关键帧、任务信息和输出文件摘要。</p></article>
+<article class="card"><div class="num">03 / DETECTION</div><h3>深伪检测与模型比较</h3><p>ViT与Xception在图像/视频数据集上的离线评估，报告ROC-AUC、AP、混淆矩阵与误判案例；分数不直接等同真实伪造概率。</p></article>
+<article class="card"><div class="num">04 / PROVENANCE</div><h3>可信溯源与完整性校验</h3><p>DCT水印、SHA-256摘要和HMAC签名形成互补核验；评估JPEG压缩、缩放和裁剪等操作下的水印表现。</p></article>
+<article class="card"><div class="num">05 / VISUALIZATION</div><h3>可解释过程工作台</h3><p>查看人脸框、关键点、对齐、网格、掩膜、融合、检测解释图及任务耗时；可切换阶段并导出过程图集。</p></article>
+<article class="card"><div class="num">06 / EXPERIMENT</div><h3>可复现实验记录</h3><p>按固定输入配对、模型版本和任务编号保存结果；导出逐样本CSV与图表，区分预训练推理、后处理改进与评估实验。</p></article>
+</div></section>
+<section class="section"><h2>处理链路</h2><div class="flow"><div class="step"><b>输入</b>授权素材与任务确认</div><div class="step"><b>检测</b>YuNet人脸定位</div><div class="step"><b>对齐</b>关键点与几何变换</div><div class="step"><b>生成</b>M1 / HyperSwap / SimSwap</div><div class="step"><b>融合</b>掩膜、校色与可选增强</div><div class="step"><b>验证</b>质量评估、深伪检测、水印与摘要</div><div class="step"><b>归档</b>任务记录、过程图与报告</div></div></section>
+<section class="section"><h2>实验设计摘要</h2><div class="metrics"><div class="metric"><strong>2 × 2</strong>生成侧：两套虚构人像数据集 × 两种预训练换脸模型</div><div class="metric"><strong>2 × 2</strong>检测侧：两套公开检测数据集 × ViT/Xception</div><div class="metric"><strong>60</strong>生成双模型配对运行（本地留存实验记录）</div><div class="metric"><strong>SHA-256</strong>输入、输出与任务文件关联校验</div></div></section>
+<section class="section"><div class="notice"><b>当前部署范围：</b>这是公开静态项目展示页，不提供在线换脸、视频上传或推理接口。完整 Gradio 应用仍在本地运行；运行需要项目模型权重，权重没有公开上传。公开页面不收集或存储访客照片/视频。所有演示应仅使用本人、虚构或明确授权素材，并清晰标注AI生成内容。</div></section>
+<footer class="footer">换颜溯真 · 人工智能安全课程项目展示<br>实验结论以项目本地日志与报告为准；页面中的模型和指标描述不构成通用性能承诺。</footer>
+</main></body></html>
